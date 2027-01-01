@@ -1,18 +1,98 @@
 [
   {
     "id": 1,
-    "tipo": "formacion",
-    "cargo": "Desarrollo de Aplicaciones Web en IES Al-Ándalus (DAW)",
-    "lugar": "Grado Superior - 2º curso",
-    "fechas": "2024 - 2026",
-    "detalles": "Estudiante de 2º año del grado superior de Desarrollo de Aplicaciones Web. Formación orientada a desarrollo front-end y back-end con tecnologías como Java, JavaScript, React, PHP, Laravel, SQL y Git."
+    "tipo": "laboral",
+    "cargo": "Prácticas de Desarrollo de Aplicaciones Web",
+    "lugar": "Savian Robotics",
+    "fechas": "oct. – dic. 2026",
+    "detalles": [
+      "Pruebas funcionales de varias aplicaciones web.",
+      "Data warehouse en SQL Server: revisión de errores y creación de procedimientos.",
+      "Trato con clientes del sector agroalimentario."
+    ]
   },
   {
     "id": 2,
     "tipo": "laboral",
-    "cargo": "Buscando primera oportunidad como Desarrollador Junior",
-    "lugar": "Disponibilidad para practicas o primer empleo",
-    "fechas": "Actualidad",
-    "detalles": "Motivado para iniciar mi trayectoria profesional en desarrollo web, aportar valor desde el primer dia y seguir creciendo técnicamente en entornos reales."
+    "cargo": "Gestor de punto de venta",
+    "lugar": "Gennera",
+    "fechas": "Desde 2019",
+    "detalles": [
+      "Trato directo con responsables de tienda para marcas de gran consumo.",
+      "Implantaciones y control de stock en grandes superficies."
+    ]
+  },
+  {
+    "id": 3,
+    "tipo": "laboral",
+    "cargo": "Formador audiovisual",
+    "lugar": "Junta de Andalucía y Escuela de Radio y Televisión de Granada",
+    "fechas": "2006 – 2015",
+    "detalles": [
+      "1.766 horas de clase en 12 cursos de formación ocupacional, con informe de la Junta de Andalucía.",
+      "Tutorías y creación de los materiales didácticos."
+    ]
+  },
+  {
+    "id": 4,
+    "tipo": "laboral",
+    "cargo": "Operador de cámara, fotógrafo y diseñador",
+    "lugar": "StudioSur y ComuniQar",
+    "fechas": "2015 – 2016",
+    "detalles": [
+      "Vídeo, fotografía y diseño para eventos y empresas."
+    ]
+  },
+  {
+    "id": 5,
+    "tipo": "formacion",
+    "cargo": "Curso de Especialización en Python (430 h)",
+    "lugar": "IES Al-Ándalus, Almería",
+    "fechas": "En curso",
+    "detalles": [
+      "Desarrollo de aplicaciones en lenguaje Python."
+    ]
+  },
+  {
+    "id": 6,
+    "tipo": "formacion",
+    "cargo": "Técnico Superior en Desarrollo de Aplicaciones Web (DAW)",
+    "lugar": "IES Al-Ándalus, Almería",
+    "fechas": "2023 – 2026",
+    "detalles": [
+      "Ciclo terminado, título en trámite.",
+      "Proyecto final: La Senda del Buen Comer, reservas online para un restaurante."
+    ]
+  },
+  {
+    "id": 7,
+    "tipo": "formacion",
+    "cargo": "Formación como docente",
+    "lugar": "Épsilon Formación y Empleo, y Forem-A",
+    "fechas": "2006 y 2008",
+    "detalles": [
+      "Metodología Didáctica (120 h).",
+      "Formación de Formadores (76 h)."
+    ]
+  },
+  {
+    "id": 9,
+    "tipo": "formacion",
+    "cargo": "Técnico de Laboratorio de Imagen (Grado Medio)",
+    "lugar": "IES Albayzín, Granada",
+    "fechas": "2000 – 2002",
+    "detalles": [
+      "Formación Profesional reglada en fotografía e imagen."
+    ]
+  },
+  {
+    "id": 8,
+    "tipo": "formacion",
+    "cargo": "Especialista en Producción y Realización de Radio y TV",
+    "lugar": "Escuela de Radio y Televisión de Granada",
+    "fechas": "1999 – 2000",
+    "detalles": [
+      "Base de mi etapa como formador y técnico audiovisual."
+    ]
   }
 ]

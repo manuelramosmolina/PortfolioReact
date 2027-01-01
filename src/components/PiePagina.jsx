@@ -1,5 +1,6 @@
 import { Box, Container, Typography, Link, Stack } from '@mui/material';
 import { GitHub, LinkedIn, Email } from '@mui/icons-material';
+import datos from '../data/infoPersonal.json';
 
 function PiePagina() {
   return (
@@ -21,16 +22,16 @@ function PiePagina() {
           alignItems="center"
         >
           <Typography variant="body2" color="text.secondary">
-            © {new Date().getFullYear()} Manuel Ramos Molina - Portfolio personal
+            © {new Date().getFullYear()} {datos.nombre}
           </Typography>
           <Stack direction="row" spacing={2}>
-            <Link href="https://github.com/manuelramosmolina" target="_blank" rel="noopener" color="inherit">
+            <Link href={datos.github} aria-label="GitHub" target="_blank" rel="noopener" color="inherit">
               <GitHub />
             </Link>
-            <Link href="https://www.linkedin.com/in/manuelramosmolina/" target="_blank" rel="noopener" color="inherit">
+            <Link href={datos.linkedin} aria-label="LinkedIn" target="_blank" rel="noopener" color="inherit">
               <LinkedIn />
             </Link>
-            <Link href="mailto:molinainformatico@gmail.com" color="inherit">
+            <Link href={`mailto:${datos.email}`} aria-label="Enviar correo" color="inherit">
               <Email />
             </Link>
           </Stack>

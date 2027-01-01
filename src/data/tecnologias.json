@@ -1,7 +1,26 @@
 {
-  "Frontend": ["HTML5", "CSS3", "JavaScript", "React", "Vite", "TypeScript"],
-  "Backend": ["Java", "PHP", "Laravel", "Node.js", "APIs REST"],
-  "Bases de datos": ["SQL", "MySQL", "SQLite"],
-  "Sistemas y DevOps": ["Linux", "Docker", "AWS", "Azure"],
-  "Herramientas": ["Git", "GitHub", "VS Code", "Postman"]
+  "Backend": [
+    "Java",
+    "PHP",
+    "Laravel"
+  ],
+  "Frontend": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Bootstrap",
+    "React"
+  ],
+  "Bases de datos": [
+    "MySQL",
+    "SQL Server"
+  ],
+  "Herramientas": [
+    "Git",
+    "GitHub",
+    "Docker"
+  ],
+  "Aprendiendo ahora": [
+    "Python"
+  ]
 }

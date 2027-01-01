@@ -6,7 +6,7 @@ import TarjetaTecnologias from '../components/TarjetaTecnologias';
 
 function LandingPage() {
   return (
-    <Container maxWidth="lg" sx={{ py: 4 }}>
+    <Container maxWidth="lg" disableGutters>
       <SeccionTresColumnas>
         <TarjetaNombre />
         <TarjetaTecnologias />

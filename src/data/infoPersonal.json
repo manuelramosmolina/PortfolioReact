@@ -1,11 +1,10 @@
 {
-  "name": "Manuel Ramos Molina",
-  "role": "Desarrollador Web",
-  "tipo": "Estudiante de DAW",
-  "yearsStudy": "2 años estudiando",
-  "degree": "Grado Superior DAW",
-  "description": "Estudiante de DAW a punto de finalizar mis estudios, con especial interés en el desarrollo web y la creación de interfaces funcionales. Busco mi primera oportunidad como desarrollador junior para crecer profesionalmente.",
-  "avatar": "/images/perfil.png",
+  "nombre": "Manuel Ramos Molina",
+  "rol": "Técnico Superior en Desarrollo de Aplicaciones Web",
+  "subtitulo": "Soporte, pruebas e implantación de software",
+  "ubicacion": "Aguadulce, Almería",
+  "descripcion": "He terminado DAW en el IES Al-Ándalus y ahora curso la especialización en Python. Antes he pasado siete años tratando con clientes y nueve dando clase: sé escuchar al usuario, explicar las cosas sin tecnicismos y probar una aplicación hasta encontrar lo que falla.",
+  "foto": "/images/perfil.webp",
   "github": "https://github.com/manuelramosmolina",
   "linkedin": "https://www.linkedin.com/in/manuelramosmolina/",
   "email": "molinainformatico@gmail.com"

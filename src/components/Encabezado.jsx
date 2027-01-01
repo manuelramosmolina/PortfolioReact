@@ -1,6 +1,7 @@
 import { AppBar, Toolbar, Typography, IconButton, Box } from '@mui/material';
 import { Brightness4, Brightness7 } from '@mui/icons-material';
 import { useContextoTema } from '../context/ContextoTema';
+import datos from '../data/infoPersonal.json';
 
 function Encabezado() {
   const { modo, alternarTema } = useContextoTema();
@@ -20,7 +21,7 @@ function Encabezado() {
               textOverflow: 'ellipsis',
             }}
           >
-            Manuel Ramos Molina
+            {datos.nombre}
           </Typography>
           <Typography
             component="p"
@@ -31,11 +32,11 @@ function Encabezado() {
               mt: 0.2,
             }}
           >
-            Desarrollador Web
+            {datos.subtitulo}
           </Typography>
         </Box>
         <Box>
-          <IconButton onClick={alternarTema} color="inherit">
+          <IconButton onClick={alternarTema} color="inherit" aria-label="Cambiar entre modo claro y oscuro">
             {modo === 'dark' ? <Brightness7 /> : <Brightness4 />}
           </IconButton>
         </Box>

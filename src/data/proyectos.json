@@ -1,55 +1,101 @@
 [
   {
-  "id": 1,
-  "titulo": "Blog Desarrollo Web",
-  "descripcion": "Proyecto sobre análisis web del módulo Posicionamiento web.",
-  "imagen": "/images/web-blog.jpg",
-  "enlace": "https://github.com/manuelramosmolina/WebBlog_HLC",
-  "enlaceWeb": "https://manuelramosmolina.github.io/WebBlog_HLC/",
-  "etiquetas": ["HTML", "Análisis Web", "Posicionamiento Web"]
-}
-,
+    "id": 1,
+    "titulo": "La Senda del Buen Comer",
+    "descripcion": "Reservas online para un restaurante. Mi proyecto final de DAW, publicado en internet.",
+    "imagen": "/images/la-senda.webp",
+    "enlace": "https://github.com/manuelramosmolina/reservas_la_senda_del_buen_comer",
+    "enlaceWeb": "https://lasendadelbuencomer.13-37-67-155.sslip.io/",
+    "etiquetas": [
+      "Laravel",
+      "PHP",
+      "MySQL",
+      "JavaScript",
+      "Docker"
+    ],
+    "puntos": [
+      "Asigna mesa automáticamente, evita reservas dobles y avisa por correo.",
+      "Panel para que el personal gestione la agenda y las mesas.",
+      "122 pruebas automáticas. En español e inglés."
+    ]
+  },
   {
     "id": 2,
-    "titulo": "PortfolioReact",
-    "descripcion": "Proyecto de Entorno Cliente. Aplicación en React. (Esta misma web).",
-    "imagen": "/images/tarea-1-dwec.jpg",
-    "enlace": "https://github.com/manuelramosmolina/PortfolioReact",
-    "enlaceWeb": "https://manuelramosmolina.github.io/PortfolioReact/#/",
-    "etiquetas": ["React", "Componentes", "Frontend"]
+    "titulo": "Sistema de Matriculación",
+    "descripcion": "Aplicación de consola en Java para gestionar alumnos, asignaturas y matrículas.",
+    "imagen": "/images/matriculacion.webp",
+    "enlace": "https://github.com/manuelramosmolina/SistemaMatriculacion_v0",
+    "etiquetas": [
+      "Java",
+      "POO",
+      "Pruebas unitarias"
+    ],
+    "puntos": [
+      "Organizada en modelo, vista y controlador, con pruebas unitarias."
+    ]
   },
   {
     "id": 3,
-    "titulo": "Librería Web",
-    "descripcion": "Proyecto de Diseño de Interfaces Web.",
-    "imagen": "/images/libreria-web.jpg",
-    "enlace": "https://github.com/manuelramosmolina/Libreria_Web",
-    "enlaceWeb": "https://manuelramosmolina.github.io/Libreria_Web/",
-    "etiquetas": ["HTML", "CSS", "Diseño Web"]
+    "titulo": "Damas en Java",
+    "descripcion": "Movimiento de una dama por el tablero, con las reglas del juego.",
+    "imagen": "/images/damas.webp",
+    "enlace": "https://github.com/manuelramosmolina/Damas",
+    "etiquetas": [
+      "Java",
+      "POO",
+      "Pruebas unitarias"
+    ],
+    "puntos": [
+      "Comprueba si cada movimiento es legal y si la ficha se convierte en dama.",
+      "Controla los errores con excepciones y tiene pruebas unitarias."
+    ]
   },
   {
     "id": 4,
-    "titulo": "Despliegue Web - GitHub",
-    "descripcion": "Proyecto de Despliegue de Aplicaciones Web.",
-    "imagen": "/images/bookrmm.jpg",
-    "enlace": "https://github.com/manuelramosmolina/TareaHLC",
-    "enlaceWeb": "https://manuelramosmolina.github.io/TareaHLC/",
-    "etiquetas": ["HTML", "Despliegue", "GIT"]
+    "titulo": "Librería Web",
+    "descripcion": "Tienda de libros con buscador, fichas y carrito de la compra.",
+    "imagen": "/images/libreria-web.webp",
+    "enlace": "https://github.com/manuelramosmolina/Libreria_Web",
+    "enlaceWeb": "https://manuelramosmolina.github.io/Libreria_Web/",
+    "etiquetas": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "puntos": [
+      "Trabajo de Diseño de Interfaces Web, publicado en GitHub Pages."
+    ]
   },
   {
     "id": 5,
-    "titulo": "Sistema de Matriculación",
-    "descripcion": "Aplicación Java para la gestión de matrículas y alumnos.",
-    "imagen": "/images/matricula.jpg",
-    "enlace": "https://github.com/manuelramosmolina/SistemaMatriculacion_v0",
-    "etiquetas": ["Java", "Gestión", "POO"]
+    "titulo": "Este portfolio",
+    "descripcion": "La web que estás viendo, hecha con React y publicada en GitHub Pages.",
+    "imagen": "/images/portfolio.webp",
+    "enlace": "https://github.com/manuelramosmolina/PortfolioReact",
+    "etiquetas": [
+      "React",
+      "Material UI",
+      "Vite"
+    ],
+    "puntos": [
+      "Los textos salen de archivos JSON, así que se actualiza sin tocar los componentes.",
+      "Tiene modo claro y oscuro, y se adapta al móvil."
+    ]
   },
   {
     "id": 6,
-    "titulo": "Juego de Damas",
-    "descripcion": "Implementación en Java del juego de Damas.",
-    "imagen": "/images/damas.jpg",
-    "enlace": "https://github.com/manuelramosmolina/Damas",
-    "etiquetas": ["Java", "Juegos", "POO"]
+    "titulo": "Blog de Desarrollo Web",
+    "descripcion": "Blog con noticias, cursos y recursos sobre desarrollo web.",
+    "imagen": "/images/blog.webp",
+    "enlace": "https://github.com/manuelramosmolina/WebBlog_HLC",
+    "enlaceWeb": "https://manuelramosmolina.github.io/WebBlog_HLC/",
+    "etiquetas": [
+      "HTML",
+      "CSS",
+      "Posicionamiento web"
+    ],
+    "puntos": [
+      "Trabajo de posicionamiento web, con mapa del sitio y analítica de visitas."
+    ]
   }
 ]

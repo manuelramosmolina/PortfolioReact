@@ -29,6 +29,7 @@ export const ProveedorTema = ({ children }) => {
                 // Tema claro
                 primary: {
                   main: '#1976d2',
+                  light: '#1565c0', // títulos: azul más oscuro para que se lea sobre blanco
                 },
                 secondary: {
                   main: '#dc004e',
@@ -42,6 +43,7 @@ export const ProveedorTema = ({ children }) => {
                 // Tema oscuro
                 primary: {
                   main: '#1976d2',
+                  light: '#42a5f5',
                 },
                 secondary: {
                   main: '#f48fb1',
